@@ -1,0 +1,6 @@
+{
+  "name": "Romantic Birthday Wish",
+  "description": "A beautiful, interactive birthday presentation website for a girlfriend, featuring animations, music, and a photo gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
