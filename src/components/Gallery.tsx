@@ -2,12 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 
 const images = [
-  { src: "/gallery/Pic1.jpeg", tagline: "A beautiful start to our journey together ❤️" },
-  { src: "/gallery/pic2.jpeg", tagline: "Those eyes that I can get lost in forever 😍" },
+  { src: "/gallery/Pic1.jpeg", tagline: "We will forever together 🧿🥺" },
+  { src: "/gallery/pic2.jpeg", tagline: "Always my favourite smile 😋🫶🏻" },
   { src: "/gallery/pic3.jpeg", tagline: "The smile that lights up my whole world ✨" },
-  { src: "/gallery/pic4.jpeg", tagline: "Every moment with you is a treasure 🎁" },
-  { src: "/gallery/pic5.jpeg", tagline: "My favorite place is right by your side 💑" },
-  { src: "/gallery/pic6.jpeg", tagline: "Here's to a lifetime of memories 🥂" }
+  { src: "/gallery/pic4.jpeg", tagline: "My personal deviii jiiii 🙇🏻😋" },
+  { src: "/gallery/pic5.jpeg", tagline: "Having a crush on you 🫠👉🏻👈🏻" },
+  { src: "/gallery/pic6.jpeg", tagline: "We will have fun together and support each other😁🤲" }
 ];
 
 export const Gallery = ({ onReplay }: { onReplay: () => void }) => {
